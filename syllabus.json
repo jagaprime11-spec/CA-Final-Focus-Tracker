@@ -1,0 +1,1804 @@
+{
+  "version": 1,
+  "scheme": "ICAI CA Final new scheme (2023), May 2027 attempt",
+  "papers": [
+    {
+      "id": "FR",
+      "short": "FR",
+      "name": "Paper 1 - Financial Reporting",
+      "group": "Group I",
+      "source": "https://boslive.icai.org/study_material_new_paper_details.php?c=final&language=English",
+      "note": "",
+      "items": [
+        {
+          "id": "FR-01",
+          "title": "Ch 1: Introduction to Indian Accounting Standards",
+          "kind": "chapter"
+        },
+        {
+          "id": "FR-02",
+          "title": "Ch 2: Conceptual Framework for Financial Reporting under Ind AS",
+          "kind": "chapter"
+        },
+        {
+          "id": "FR-03",
+          "title": "Ch 3: Ind AS on Presentation of Items in the Financial Statements",
+          "kind": "chapter",
+          "units": [
+            "Ind AS 1",
+            "Ind AS 34",
+            "Ind AS 7"
+          ]
+        },
+        {
+          "id": "FR-04",
+          "title": "Ch 4: Ind AS on Measurement based on Accounting Policies",
+          "kind": "chapter",
+          "units": [
+            "Ind AS 8",
+            "Ind AS 10",
+            "Ind AS 113"
+          ]
+        },
+        {
+          "id": "FR-05",
+          "title": "Ch 5: Ind AS 115 Revenue from Contracts with Customers",
+          "kind": "chapter"
+        },
+        {
+          "id": "FR-06",
+          "title": "Ch 6: Ind AS on Assets of the Financial Statements",
+          "kind": "chapter",
+          "units": [
+            "Ind AS 2",
+            "Ind AS 16",
+            "Ind AS 23",
+            "Ind AS 36",
+            "Ind AS 38",
+            "Ind AS 40",
+            "Ind AS 105",
+            "Ind AS 116"
+          ]
+        },
+        {
+          "id": "FR-07",
+          "title": "Ch 7: Other Indian Accounting Standards",
+          "kind": "chapter",
+          "units": [
+            "Ind AS 41",
+            "Ind AS 20",
+            "Ind AS 102"
+          ]
+        },
+        {
+          "id": "FR-08",
+          "title": "Ch 8: Ind AS on Liabilities of the Financial Statements",
+          "kind": "chapter",
+          "units": [
+            "Ind AS 19",
+            "Ind AS 37"
+          ]
+        },
+        {
+          "id": "FR-09",
+          "title": "Ch 9: Ind AS on Items impacting the Financial Statements",
+          "kind": "chapter",
+          "units": [
+            "Ind AS 12",
+            "Ind AS 21"
+          ]
+        },
+        {
+          "id": "FR-10",
+          "title": "Ch 10: Ind AS on Disclosures in the Financial Statements",
+          "kind": "chapter",
+          "units": [
+            "Ind AS 24",
+            "Ind AS 33",
+            "Ind AS 108"
+          ]
+        },
+        {
+          "id": "FR-11",
+          "title": "Ch 11: Accounting and Reporting of Financial Instruments",
+          "kind": "chapter",
+          "units": [
+            "Scope and Definitions",
+            "Classification and Measurement",
+            "Equity and Financial Liabilities",
+            "Derivatives and Embedded Derivatives",
+            "Recognition and Derecognition",
+            "Hedge Accounting",
+            "Disclosures"
+          ]
+        },
+        {
+          "id": "FR-12",
+          "title": "Ch 12: Ind AS 103 Business Combinations",
+          "kind": "chapter"
+        },
+        {
+          "id": "FR-13",
+          "title": "Ch 13: Consolidated and Separate Financial Statements of Group Entities",
+          "kind": "chapter"
+        },
+        {
+          "id": "FR-14",
+          "title": "Ch 14: Ind AS 101 First-time Adoption of Indian Accounting Standards",
+          "kind": "chapter"
+        },
+        {
+          "id": "FR-15",
+          "title": "Ch 15: Analysis of Financial Statements",
+          "kind": "chapter"
+        },
+        {
+          "id": "FR-16",
+          "title": "Ch 16: Professional and Ethical Duty of a Chartered Accountant",
+          "kind": "chapter"
+        },
+        {
+          "id": "FR-17",
+          "title": "Ch 17: Accounting and Technology",
+          "kind": "chapter"
+        },
+        {
+          "id": "FR-RTP-MAY27",
+          "title": "RTP - May 2027 (when released)",
+          "kind": "rtp"
+        },
+        {
+          "id": "FR-RTP-NOV26",
+          "title": "RTP - Nov 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "FR-RTP-MAY26",
+          "title": "RTP - May 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "FR-RTP-JAN26",
+          "title": "RTP - Jan 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "FR-RTP-SEP25",
+          "title": "RTP - Sep 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "FR-RTP-MAY25",
+          "title": "RTP - May 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "FR-RTP-NOV24",
+          "title": "RTP - Nov 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "FR-RTP-MAY24",
+          "title": "RTP - May 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "FR-MTP-MAY27-S1",
+          "title": "MTP Series I - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "FR-MTP-MAY27-S2",
+          "title": "MTP Series II - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "FR-MTP-NOV26-S1",
+          "title": "MTP Series I - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "FR-MTP-NOV26-S2",
+          "title": "MTP Series II - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "FR-MTP-MAY26-S1",
+          "title": "MTP Series I - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "FR-MTP-MAY26-S2",
+          "title": "MTP Series II - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "FR-MTP-JAN26-S1",
+          "title": "MTP Series I - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "FR-MTP-JAN26-S2",
+          "title": "MTP Series II - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "FR-MTP-SEP25-S1",
+          "title": "MTP Series I - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "FR-MTP-SEP25-S2",
+          "title": "MTP Series II - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "FR-PYQP-NOV26",
+          "title": "PYQP (past paper + suggested answers) - Nov 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "FR-PYQP-MAY26",
+          "title": "PYQP (past paper + suggested answers) - May 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "FR-PYQP-JAN26",
+          "title": "PYQP (past paper + suggested answers) - Jan 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "FR-PYQP-SEP25",
+          "title": "PYQP (past paper + suggested answers) - Sep 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "FR-PYQP-MAY25",
+          "title": "PYQP (past paper + suggested answers) - May 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "FR-PYQP-NOV24",
+          "title": "PYQP (past paper + suggested answers) - Nov 2024",
+          "kind": "pyqp"
+        },
+        {
+          "id": "FR-PYQP-MAY24",
+          "title": "PYQP (past paper + suggested answers) - May 2024",
+          "kind": "pyqp"
+        }
+      ]
+    },
+    {
+      "id": "AFM",
+      "short": "AFM",
+      "name": "Paper 2 - Advanced Financial Management",
+      "group": "Group I",
+      "source": "https://boslive.icai.org/study_material_new_paper_details.php?c=final&language=English",
+      "note": "",
+      "items": [
+        {
+          "id": "AFM-01",
+          "title": "Ch 1: Financial Policy and Corporate Strategy",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-02",
+          "title": "Ch 2: Risk Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-03",
+          "title": "Ch 3: Advanced Capital Budgeting Decisions",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-04",
+          "title": "Ch 4: Security Analysis",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-05",
+          "title": "Ch 5: Security Valuation",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-06",
+          "title": "Ch 6: Portfolio Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-07",
+          "title": "Ch 7: Securitization",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-08",
+          "title": "Ch 8: Mutual Funds",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-09",
+          "title": "Ch 9: Derivatives Analysis and Valuation",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-10",
+          "title": "Ch 10: Foreign Exchange Exposure and Risk Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-11",
+          "title": "Ch 11: International Financial Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-12",
+          "title": "Ch 12: Interest Rate Risk Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-13",
+          "title": "Ch 13: Business Valuation",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-14",
+          "title": "Ch 14: Mergers, Acquisitions and Corporate Restructuring",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-15",
+          "title": "Ch 15: Startup Finance",
+          "kind": "chapter"
+        },
+        {
+          "id": "AFM-RTP-MAY27",
+          "title": "RTP - May 2027 (when released)",
+          "kind": "rtp"
+        },
+        {
+          "id": "AFM-RTP-NOV26",
+          "title": "RTP - Nov 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "AFM-RTP-MAY26",
+          "title": "RTP - May 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "AFM-RTP-JAN26",
+          "title": "RTP - Jan 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "AFM-RTP-SEP25",
+          "title": "RTP - Sep 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "AFM-RTP-MAY25",
+          "title": "RTP - May 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "AFM-RTP-NOV24",
+          "title": "RTP - Nov 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "AFM-RTP-MAY24",
+          "title": "RTP - May 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "AFM-MTP-MAY27-S1",
+          "title": "MTP Series I - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "AFM-MTP-MAY27-S2",
+          "title": "MTP Series II - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "AFM-MTP-NOV26-S1",
+          "title": "MTP Series I - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AFM-MTP-NOV26-S2",
+          "title": "MTP Series II - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AFM-MTP-MAY26-S1",
+          "title": "MTP Series I - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AFM-MTP-MAY26-S2",
+          "title": "MTP Series II - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AFM-MTP-JAN26-S1",
+          "title": "MTP Series I - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AFM-MTP-JAN26-S2",
+          "title": "MTP Series II - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AFM-MTP-SEP25-S1",
+          "title": "MTP Series I - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "AFM-MTP-SEP25-S2",
+          "title": "MTP Series II - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "AFM-PYQP-NOV26",
+          "title": "PYQP (past paper + suggested answers) - Nov 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AFM-PYQP-MAY26",
+          "title": "PYQP (past paper + suggested answers) - May 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AFM-PYQP-JAN26",
+          "title": "PYQP (past paper + suggested answers) - Jan 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AFM-PYQP-SEP25",
+          "title": "PYQP (past paper + suggested answers) - Sep 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AFM-PYQP-MAY25",
+          "title": "PYQP (past paper + suggested answers) - May 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AFM-PYQP-NOV24",
+          "title": "PYQP (past paper + suggested answers) - Nov 2024",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AFM-PYQP-MAY24",
+          "title": "PYQP (past paper + suggested answers) - May 2024",
+          "kind": "pyqp"
+        }
+      ]
+    },
+    {
+      "id": "AUDIT",
+      "short": "Audit",
+      "name": "Paper 3 - Advanced Auditing, Assurance and Professional Ethics",
+      "group": "Group I",
+      "source": "https://boslive.icai.org/study_material_new_paper_details.php?c=final&language=English",
+      "note": "",
+      "items": [
+        {
+          "id": "AUDIT-01",
+          "title": "Ch 1: Quality Control",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-02",
+          "title": "Ch 2: General Auditing Principles and Auditors' Responsibilities",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-03",
+          "title": "Ch 3: Audit Planning, Strategy and Execution",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-04",
+          "title": "Ch 4: Materiality, Risk Assessment and Internal Control",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-05",
+          "title": "Ch 5: Audit Evidence",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-06",
+          "title": "Ch 6: Completion and Review",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-07",
+          "title": "Ch 7: Reporting",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-08",
+          "title": "Ch 8: Specialised Areas",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-09",
+          "title": "Ch 9: Audit-related Services",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-10",
+          "title": "Ch 10: Review of Financial Information",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-11",
+          "title": "Ch 11: Prospective Financial Information and Other Assurance Services",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-12",
+          "title": "Ch 12: Digital Auditing & Assurance",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-13",
+          "title": "Ch 13: Group Audits",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-14",
+          "title": "Ch 14: Special Features of Audit of Banks & Non-Banking Financial Companies",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-15",
+          "title": "Ch 15: Overview of Audit of Public Sector Undertakings",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-16",
+          "title": "Ch 16: Internal Audit",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-17",
+          "title": "Ch 17: Due Diligence, Investigation & Forensic Audit",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-18",
+          "title": "Ch 18: Emerging Areas: Sustainable Development Goals (SDG) & Environment, Social and Governance (ESG) Assurance",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-19",
+          "title": "Ch 19: Professional Ethics & Liabilities of Auditors",
+          "kind": "chapter"
+        },
+        {
+          "id": "AUDIT-RTP-MAY27",
+          "title": "RTP - May 2027 (when released)",
+          "kind": "rtp"
+        },
+        {
+          "id": "AUDIT-RTP-NOV26",
+          "title": "RTP - Nov 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "AUDIT-RTP-MAY26",
+          "title": "RTP - May 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "AUDIT-RTP-JAN26",
+          "title": "RTP - Jan 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "AUDIT-RTP-SEP25",
+          "title": "RTP - Sep 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "AUDIT-RTP-MAY25",
+          "title": "RTP - May 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "AUDIT-RTP-NOV24",
+          "title": "RTP - Nov 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "AUDIT-RTP-MAY24",
+          "title": "RTP - May 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "AUDIT-MTP-MAY27-S1",
+          "title": "MTP Series I - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "AUDIT-MTP-MAY27-S2",
+          "title": "MTP Series II - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "AUDIT-MTP-NOV26-S1",
+          "title": "MTP Series I - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AUDIT-MTP-NOV26-S2",
+          "title": "MTP Series II - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AUDIT-MTP-MAY26-S1",
+          "title": "MTP Series I - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AUDIT-MTP-MAY26-S2",
+          "title": "MTP Series II - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AUDIT-MTP-JAN26-S1",
+          "title": "MTP Series I - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AUDIT-MTP-JAN26-S2",
+          "title": "MTP Series II - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "AUDIT-MTP-SEP25-S1",
+          "title": "MTP Series I - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "AUDIT-MTP-SEP25-S2",
+          "title": "MTP Series II - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "AUDIT-PYQP-NOV26",
+          "title": "PYQP (past paper + suggested answers) - Nov 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AUDIT-PYQP-MAY26",
+          "title": "PYQP (past paper + suggested answers) - May 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AUDIT-PYQP-JAN26",
+          "title": "PYQP (past paper + suggested answers) - Jan 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AUDIT-PYQP-SEP25",
+          "title": "PYQP (past paper + suggested answers) - Sep 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AUDIT-PYQP-MAY25",
+          "title": "PYQP (past paper + suggested answers) - May 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AUDIT-PYQP-NOV24",
+          "title": "PYQP (past paper + suggested answers) - Nov 2024",
+          "kind": "pyqp"
+        },
+        {
+          "id": "AUDIT-PYQP-MAY24",
+          "title": "PYQP (past paper + suggested answers) - May 2024",
+          "kind": "pyqp"
+        }
+      ]
+    },
+    {
+      "id": "DT",
+      "short": "DT",
+      "name": "Paper 4 - Direct Tax Laws & International Taxation",
+      "group": "Group II",
+      "source": "https://boslive.icai.org/study_material_new_paper_details.php?c=final&language=English",
+      "note": "May 2027 onwards: Income-tax Act, 2025 (same 28 chapters)",
+      "items": [
+        {
+          "id": "DT-01",
+          "title": "Ch 1: Basic Concepts",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-02",
+          "title": "Ch 2: Incomes which do not form part of Total Income",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-03",
+          "title": "Ch 3: Profits and Gains of Business or Profession",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-04",
+          "title": "Ch 4: Capital Gains",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-05",
+          "title": "Ch 5: Income from Other Sources",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-06",
+          "title": "Ch 6: Income of Other Persons included in Assessee's Total Income",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-07",
+          "title": "Ch 7: Aggregation of Income, Set Off or Carry Forward of Losses",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-08",
+          "title": "Ch 8: Deductions from Gross Total Income",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-09",
+          "title": "Ch 9: Assessment of Various Entities",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-10",
+          "title": "Ch 10: Assessment of Trusts and Institutions, Political Parties and Other Special Entities",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-11",
+          "title": "Ch 11: Tax Planning, Tax Avoidance and Tax Evasion",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-12",
+          "title": "Ch 12: Taxation of Digital Transactions",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-13",
+          "title": "Ch 13: Deduction, Collection and Recovery of Tax",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-14",
+          "title": "Ch 14: Income Tax Authorities",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-15",
+          "title": "Ch 15: Assessment Procedure",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-16",
+          "title": "Ch 16: Appeals and Revision",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-17",
+          "title": "Ch 17: Dispute Resolution",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-18",
+          "title": "Ch 18: Miscellaneous Provisions",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-19",
+          "title": "Ch 19: Provisions to Counteract Unethical Tax Practices",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-20",
+          "title": "Ch 20: Tax Audit and Ethical Compliances",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-21",
+          "title": "Ch 21: Non Resident Taxation",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-22",
+          "title": "Ch 22: Double Taxation Relief",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-23",
+          "title": "Ch 23: Advance Rulings",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-24",
+          "title": "Ch 24: Transfer Pricing",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-25",
+          "title": "Ch 25: Fundamentals of BEPS",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-26",
+          "title": "Ch 26: Application and Interpretation of Tax Treaties",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-27",
+          "title": "Ch 27: Overview of Model Tax Conventions",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-28",
+          "title": "Ch 28: Latest Developments in International Taxation",
+          "kind": "chapter"
+        },
+        {
+          "id": "DT-RTP-MAY27",
+          "title": "RTP - May 2027 (when released)",
+          "kind": "rtp"
+        },
+        {
+          "id": "DT-RTP-NOV26",
+          "title": "RTP - Nov 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "DT-RTP-MAY26",
+          "title": "RTP - May 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "DT-RTP-JAN26",
+          "title": "RTP - Jan 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "DT-RTP-SEP25",
+          "title": "RTP - Sep 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "DT-RTP-MAY25",
+          "title": "RTP - May 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "DT-RTP-NOV24",
+          "title": "RTP - Nov 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "DT-RTP-MAY24",
+          "title": "RTP - May 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "DT-MTP-MAY27-S1",
+          "title": "MTP Series I - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "DT-MTP-MAY27-S2",
+          "title": "MTP Series II - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "DT-MTP-NOV26-S1",
+          "title": "MTP Series I - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "DT-MTP-NOV26-S2",
+          "title": "MTP Series II - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "DT-MTP-MAY26-S1",
+          "title": "MTP Series I - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "DT-MTP-MAY26-S2",
+          "title": "MTP Series II - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "DT-MTP-JAN26-S1",
+          "title": "MTP Series I - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "DT-MTP-JAN26-S2",
+          "title": "MTP Series II - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "DT-MTP-SEP25-S1",
+          "title": "MTP Series I - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "DT-MTP-SEP25-S2",
+          "title": "MTP Series II - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "DT-PYQP-NOV26",
+          "title": "PYQP (past paper + suggested answers) - Nov 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "DT-PYQP-MAY26",
+          "title": "PYQP (past paper + suggested answers) - May 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "DT-PYQP-JAN26",
+          "title": "PYQP (past paper + suggested answers) - Jan 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "DT-PYQP-SEP25",
+          "title": "PYQP (past paper + suggested answers) - Sep 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "DT-PYQP-MAY25",
+          "title": "PYQP (past paper + suggested answers) - May 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "DT-PYQP-NOV24",
+          "title": "PYQP (past paper + suggested answers) - Nov 2024",
+          "kind": "pyqp"
+        },
+        {
+          "id": "DT-PYQP-MAY24",
+          "title": "PYQP (past paper + suggested answers) - May 2024",
+          "kind": "pyqp"
+        }
+      ]
+    },
+    {
+      "id": "IDT",
+      "short": "IDT",
+      "name": "Paper 5 - Indirect Tax Laws",
+      "group": "Group II",
+      "source": "https://boslive.icai.org/study_material_new_paper_details.php?c=final&language=English",
+      "note": "",
+      "items": [
+        {
+          "id": "IDT-01",
+          "title": "Ch 1: GST: Supply under GST",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-02",
+          "title": "Ch 2: GST: Charge of GST",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-03",
+          "title": "Ch 3: GST: Place of Supply",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-04",
+          "title": "Ch 4: GST: Exemptions from GST",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-05",
+          "title": "Ch 5: GST: Time of Supply",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-06",
+          "title": "Ch 6: GST: Value of Supply",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-07",
+          "title": "Ch 7: GST: Input Tax Credit",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-08",
+          "title": "Ch 8: GST: Registration",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-09",
+          "title": "Ch 9: GST: Tax Invoice, Credit and Debit Notes",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-10",
+          "title": "Ch 10: GST: Accounts and Records; E-way Bill",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-11",
+          "title": "Ch 11: GST: Payment of Tax",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-12",
+          "title": "Ch 12: GST: Electronic Commerce Transactions under GST",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-13",
+          "title": "Ch 13: GST: Returns",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-14",
+          "title": "Ch 14: GST: Import and Export under GST",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-15",
+          "title": "Ch 15: GST: Refunds",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-16",
+          "title": "Ch 16: GST: Job Work",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-17",
+          "title": "Ch 17: GST: Assessment and Audit",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-18",
+          "title": "Ch 18: GST: Inspection, Search, Seizure and Arrest",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-19",
+          "title": "Ch 19: GST: Demand and Recovery",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-20",
+          "title": "Ch 20: GST: Liability to Pay in Certain Cases",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-21",
+          "title": "Ch 21: GST: Offences and Penalties and Ethical Aspects under GST",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-22",
+          "title": "Ch 22: GST: Appeals and Revisions",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-23",
+          "title": "Ch 23: GST: Advance Ruling",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-24",
+          "title": "Ch 24: GST: Miscellaneous Provisions",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-25",
+          "title": "Ch 25: Customs: Levy of and Exemptions from Customs Duty",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-26",
+          "title": "Ch 26: Customs: Types of Duty",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-27",
+          "title": "Ch 27: Customs: Classification of Imported & Exported Goods",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-28",
+          "title": "Ch 28: Customs: Valuation under the Customs Act, 1962",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-29",
+          "title": "Ch 29: Customs: Importation and Exportation of Goods",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-30",
+          "title": "Ch 30: Customs: Warehousing",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-31",
+          "title": "Ch 31: Customs: Refund",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-32",
+          "title": "Ch 32: Customs: Foreign Trade Policy",
+          "kind": "chapter"
+        },
+        {
+          "id": "IDT-RTP-MAY27",
+          "title": "RTP - May 2027 (when released)",
+          "kind": "rtp"
+        },
+        {
+          "id": "IDT-RTP-NOV26",
+          "title": "RTP - Nov 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "IDT-RTP-MAY26",
+          "title": "RTP - May 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "IDT-RTP-JAN26",
+          "title": "RTP - Jan 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "IDT-RTP-SEP25",
+          "title": "RTP - Sep 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "IDT-RTP-MAY25",
+          "title": "RTP - May 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "IDT-RTP-NOV24",
+          "title": "RTP - Nov 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "IDT-RTP-MAY24",
+          "title": "RTP - May 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "IDT-MTP-MAY27-S1",
+          "title": "MTP Series I - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "IDT-MTP-MAY27-S2",
+          "title": "MTP Series II - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "IDT-MTP-NOV26-S1",
+          "title": "MTP Series I - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IDT-MTP-NOV26-S2",
+          "title": "MTP Series II - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IDT-MTP-MAY26-S1",
+          "title": "MTP Series I - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IDT-MTP-MAY26-S2",
+          "title": "MTP Series II - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IDT-MTP-JAN26-S1",
+          "title": "MTP Series I - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IDT-MTP-JAN26-S2",
+          "title": "MTP Series II - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IDT-MTP-SEP25-S1",
+          "title": "MTP Series I - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "IDT-MTP-SEP25-S2",
+          "title": "MTP Series II - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "IDT-PYQP-NOV26",
+          "title": "PYQP (past paper + suggested answers) - Nov 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IDT-PYQP-MAY26",
+          "title": "PYQP (past paper + suggested answers) - May 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IDT-PYQP-JAN26",
+          "title": "PYQP (past paper + suggested answers) - Jan 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IDT-PYQP-SEP25",
+          "title": "PYQP (past paper + suggested answers) - Sep 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IDT-PYQP-MAY25",
+          "title": "PYQP (past paper + suggested answers) - May 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IDT-PYQP-NOV24",
+          "title": "PYQP (past paper + suggested answers) - Nov 2024",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IDT-PYQP-MAY24",
+          "title": "PYQP (past paper + suggested answers) - May 2024",
+          "kind": "pyqp"
+        }
+      ]
+    },
+    {
+      "id": "IBS",
+      "short": "IBS",
+      "name": "Paper 6 - Integrated Business Solutions (Multidisciplinary Case Study with Strategic Management)",
+      "group": "Group II",
+      "source": "https://boslive.icai.org/study_material_new_paper_details.php?c=final&language=English",
+      "note": "Case-study paper: no chapters of its own; draws on Papers 1-5 + SPOM Set A and B",
+      "items": [
+        {
+          "id": "IBS-01",
+          "title": "ICAI IBS Case Study Digest",
+          "kind": "case"
+        },
+        {
+          "id": "IBS-02",
+          "title": "ICAI IBS Case Study Digest - Volume II",
+          "kind": "case"
+        },
+        {
+          "id": "IBS-03",
+          "title": "ICAI weekly case studies (Notes, Assignments & Additional Guidance Content)",
+          "kind": "case"
+        },
+        {
+          "id": "IBS-04",
+          "title": "Strategic Management - concepts and case-study practice",
+          "kind": "case"
+        },
+        {
+          "id": "IBS-RTP-MAY27",
+          "title": "RTP - May 2027 (when released)",
+          "kind": "rtp"
+        },
+        {
+          "id": "IBS-RTP-NOV26",
+          "title": "RTP - Nov 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "IBS-RTP-MAY26",
+          "title": "RTP - May 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "IBS-RTP-JAN26",
+          "title": "RTP - Jan 2026",
+          "kind": "rtp"
+        },
+        {
+          "id": "IBS-RTP-SEP25",
+          "title": "RTP - Sep 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "IBS-RTP-MAY25",
+          "title": "RTP - May 2025",
+          "kind": "rtp"
+        },
+        {
+          "id": "IBS-RTP-NOV24",
+          "title": "RTP - Nov 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "IBS-RTP-MAY24",
+          "title": "RTP - May 2024",
+          "kind": "rtp"
+        },
+        {
+          "id": "IBS-MTP-MAY27-S1",
+          "title": "MTP Series I - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "IBS-MTP-MAY27-S2",
+          "title": "MTP Series II - May 2027 (when released)",
+          "kind": "mtp"
+        },
+        {
+          "id": "IBS-MTP-NOV26-S1",
+          "title": "MTP Series I - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IBS-MTP-NOV26-S2",
+          "title": "MTP Series II - Nov 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IBS-MTP-MAY26-S1",
+          "title": "MTP Series I - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IBS-MTP-MAY26-S2",
+          "title": "MTP Series II - May 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IBS-MTP-JAN26-S1",
+          "title": "MTP Series I - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IBS-MTP-JAN26-S2",
+          "title": "MTP Series II - Jan 2026",
+          "kind": "mtp"
+        },
+        {
+          "id": "IBS-MTP-SEP25-S1",
+          "title": "MTP Series I - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "IBS-MTP-SEP25-S2",
+          "title": "MTP Series II - Sep 2025",
+          "kind": "mtp"
+        },
+        {
+          "id": "IBS-PYQP-NOV26",
+          "title": "PYQP (past paper + suggested answers) - Nov 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IBS-PYQP-MAY26",
+          "title": "PYQP (past paper + suggested answers) - May 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IBS-PYQP-JAN26",
+          "title": "PYQP (past paper + suggested answers) - Jan 2026",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IBS-PYQP-SEP25",
+          "title": "PYQP (past paper + suggested answers) - Sep 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IBS-PYQP-MAY25",
+          "title": "PYQP (past paper + suggested answers) - May 2025",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IBS-PYQP-NOV24",
+          "title": "PYQP (past paper + suggested answers) - Nov 2024",
+          "kind": "pyqp"
+        },
+        {
+          "id": "IBS-PYQP-MAY24",
+          "title": "PYQP (past paper + suggested answers) - May 2024",
+          "kind": "pyqp"
+        }
+      ]
+    },
+    {
+      "id": "SPOM-A",
+      "short": "SPOM A - CEL",
+      "name": "SPOM Set A (compulsory) - Corporate and Economic Laws",
+      "group": "SPOM",
+      "source": "https://www.icai.org/post/self-paced-online-modules-set-a-nset-2026",
+      "note": "",
+      "items": [
+        {
+          "id": "SPOM-A-01",
+          "title": "Ch 1: Company Law: Appointment and Qualification of Directors",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-02",
+          "title": "Ch 2: Company Law: Appointment and Remuneration of Managerial Personnel",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-03",
+          "title": "Ch 3: Company Law: Meetings of Board and Its Powers",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-04",
+          "title": "Ch 4: Company Law: Inspection, Inquiry and Investigation",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-05",
+          "title": "Ch 5: Company Law: Compromises, Arrangements and Amalgamations",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-06",
+          "title": "Ch 6: Company Law: Prevention of Oppression and Mismanagement",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-07",
+          "title": "Ch 7: Company Law: Winding Up",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-08",
+          "title": "Ch 8: Company Law: Miscellaneous Provisions",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-09",
+          "title": "Ch 9: Company Law: Adjudication, Special Courts, NCLT & NCLAT",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-10",
+          "title": "Ch 10: Company Law: e-Filing",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-11",
+          "title": "Ch 11: Securities Laws: SEBI Act, 1992, SEBI (LODR) 2015, SEBI (ICDR) 2018, SEBI (SAST) 2011 and SEBI (PIT) 2015",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-12",
+          "title": "Ch 12: Economic Laws: The Foreign Exchange Management Act, 1999",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-13",
+          "title": "Ch 13: Economic Laws: The Foreign Contribution Regulation Act, 2010",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-14",
+          "title": "Ch 14: Economic Laws: The Insolvency and Bankruptcy Code, 2016",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-A-REV",
+          "title": "Revision / practice questions (self-added)",
+          "kind": "revision"
+        }
+      ]
+    },
+    {
+      "id": "SPOM-B",
+      "short": "SPOM B - SCPM",
+      "name": "SPOM Set B (compulsory) - Strategic Cost and Performance Management",
+      "group": "SPOM",
+      "source": "https://www.icai.org/post/self-paced-online-modules-set-b-nset",
+      "note": "",
+      "items": [
+        {
+          "id": "SPOM-B-01",
+          "title": "Ch 1: Introduction to Strategic Cost Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-02",
+          "title": "Ch 2: Modern Business Environment",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-03",
+          "title": "Ch 3: Lean System and Innovation",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-04",
+          "title": "Ch 4: Specialist Cost Management Techniques",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-05",
+          "title": "Ch 5: Management of Cost Strategically for Emerging Business Models",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-06",
+          "title": "Ch 6: Strategic Revenue Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-07",
+          "title": "Ch 7: Strategic Profit Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-08",
+          "title": "Ch 8: Introduction to Strategic Performance Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-09",
+          "title": "Ch 9: Strategic Performance Measures in Private Sector",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-10",
+          "title": "Ch 10: Strategic Performance Measures in the Not-for-Profit Organisations",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-11",
+          "title": "Ch 11: Preparation of Performance Reports",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-12",
+          "title": "Ch 12: Divisional Transfer Pricing",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-13",
+          "title": "Ch 13: Standard Costing",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-14",
+          "title": "Ch 14: Case Study",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-B-REV",
+          "title": "Revision / practice questions (self-added)",
+          "kind": "revision"
+        }
+      ]
+    },
+    {
+      "id": "SPOM-C-VAL",
+      "short": "SPOM C - Valuation",
+      "name": "SPOM Set C (elective, yours) - Paper 8: Valuation",
+      "group": "SPOM",
+      "source": "https://boslive.icai.org/sm_chapter_details.php?m_id=98&p_id=70",
+      "note": "",
+      "items": [
+        {
+          "id": "SPOM-C-VAL-01",
+          "title": "Ch 1: Introduction to Valuation",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-C-VAL-02",
+          "title": "Ch 2: Need and Purpose of Valuation",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-C-VAL-03",
+          "title": "Ch 3: Valuation Approaches and Methodologies",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-C-VAL-04",
+          "title": "Ch 4: Valuation Documentation & Report",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-C-VAL-05",
+          "title": "Ch 5: Valuation Standards",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-C-VAL-06",
+          "title": "Ch 6: Other Applications of Valuation",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-C-VAL-REV",
+          "title": "Revision / practice questions (self-added)",
+          "kind": "revision"
+        }
+      ]
+    },
+    {
+      "id": "SPOM-D-DEC",
+      "short": "SPOM D - DEC",
+      "name": "SPOM Set D (yours) - Paper 4: Digital Ecosystem and Controls",
+      "group": "SPOM",
+      "source": "https://boslive.icai.org/sm_unit_details.php?c_id=700 (units 1-5: c_id=700..704)",
+      "note": "",
+      "items": [
+        {
+          "id": "SPOM-D-DEC-01",
+          "title": "Ch 1: Governance and Management of Digital Ecosystem",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-02",
+          "title": "Ch 2: Governance, Risk and Compliance (GRC) Framework",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-03",
+          "title": "Ch 3: Enterprise Risk Management Framework",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-04",
+          "title": "Ch 4: Information System Security Policy",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-05",
+          "title": "Ch 5: Business Continuity Planning and Disaster Recovery Planning",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-06",
+          "title": "Ch 6: Information Systems Life Cycle",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-07",
+          "title": "Ch 7: System Acquisition and Development Methodologies",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-08",
+          "title": "Ch 8: Information Systems' Control",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-09",
+          "title": "Ch 9: Information Technology Tools",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-10",
+          "title": "Ch 10: Digital Data and Analysis",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-11",
+          "title": "Ch 11: Business Intelligence",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-12",
+          "title": "Ch 12: Digital Economy",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-13",
+          "title": "Ch 13: Emerging Technologies",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-D-DEC-REV",
+          "title": "Revision / practice questions (self-added)",
+          "kind": "revision"
+        }
+      ]
+    },
+    {
+      "id": "SPOM-OTHER",
+      "short": "Other SPOM",
+      "name": "Other SPOM Set C / Set D options (not chosen)",
+      "group": "SPOM",
+      "source": "https://www.icai.org/post/self-paced-online-modules-set-b-nset",
+      "note": "Module names only (verified list); chapter lists not loaded",
+      "items": [
+        {
+          "id": "SPOM-OTH-01",
+          "title": "SET C: Risk Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-02",
+          "title": "SET C: Sustainable Development and Sustainability Reporting",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-03",
+          "title": "SET C: Public Finance and Government Accounting",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-04",
+          "title": "SET C: The Insolvency and Bankruptcy Code, 2016",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-05",
+          "title": "SET C: International Taxation",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-06",
+          "title": "SET C: The Arbitration and Conciliation Act, 1996",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-07",
+          "title": "SET C: Forensic Accounting",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-08",
+          "title": "SET C: Financial Services and Capital Markets",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-09",
+          "title": "SET C: Forex and Treasury Management",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-10",
+          "title": "SET D: The Constitution of India & Art of Advocacy",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-11",
+          "title": "SET D: Psychology & Philosophy",
+          "kind": "chapter"
+        },
+        {
+          "id": "SPOM-OTH-12",
+          "title": "SET D: Entrepreneurship & Start-up Ecosystem",
+          "kind": "chapter"
+        }
+      ],
+      "optional": true
+    }
+  ]
+}

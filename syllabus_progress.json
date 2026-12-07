@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "items": {
+    "SPOM-C-VAL-01": {
+      "done": true,
+      "date": "2026-11-20",
+      "note": "pre-marked"
+    },
+    "SPOM-C-VAL-02": {
+      "done": true,
+      "date": "2026-11-20",
+      "note": "pre-marked"
+    },
+    "SPOM-C-VAL-03": {
+      "done": true,
+      "date": "2026-11-20",
+      "note": "pre-marked"
+    },
+    "SPOM-C-VAL-04": {
+      "done": true,
+      "date": "2026-11-20",
+      "note": ""
+    },
+    "SPOM-C-VAL-05": {
+      "done": true,
+      "date": "2026-11-22",
+      "note": ""
+    }
+  }
+}

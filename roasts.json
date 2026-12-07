@@ -1,0 +1,241 @@
+{
+  "version": 3,
+  "greeting": [
+    "Good day, {name}. All systems are online. Shall we begin the studying?",
+    "Welcome back, {name}. The syllabus has not shrunk in your absence.",
+    "Systems nominal, {name}. {days_left} days to the exam. Let us make today count."
+  ],
+  "distracted": [
+    "{name}, your attention appears to have wandered. The books are over here.",
+    "Sir, I am detecting a distinct lack of studying. Do try to keep up.",
+    "{name}, the ceiling is not on the syllabus.",
+    "Looking away again, {name}? The exam will not look away from you.",
+    "Focus levels dropping, {name}. I would hate to log this as a hobby.",
+    "{name}, the Chartered Accountant of your dreams is watching. Disappointed, but watching."
+  ],
+  "away": [
+    "{name}, the desk is empty. I assume the break is strategic.",
+    "Sir, I have lost visual contact. Please return to your post.",
+    "{name}, wherever you are, the books are still here, and so is the syllabus."
+  ],
+  "drowsy": [
+    "{name}, your eyes have been closed for some time. This is a study session, not a nap.",
+    "Sir, I am detecting sleep. Splash some water on your face.",
+    "{name}, I believe you are asleep. Debits and credits do not absorb themselves."
+  ],
+  "distracted_clean": [
+    "{name}, a gentle reminder: please return to your studies.",
+    "Your focus has drifted a little, {name}. Back to the books when you are ready."
+  ],
+  "away_clean": [
+    "{name}, I can no longer see you. Please return to your desk when you are ready."
+  ],
+  "drowsy_clean": [
+    "{name}, you seem to be getting sleepy. A short stretch might help."
+  ],
+  "roast_1": [
+    "{name}, your attention appears to have wandered. {subject} is waiting for you.",
+    "Gentle reminder, {name}: the exam is in {days_left} days, and it will not postpone itself.",
+    "{name}, that is {wasted_min} minutes off task today. Let us not make it a habit.",
+    "Eyes on the book, {name}. {goals_left} goals are still pending.",
+    "A small drift, {name}. Come back to {subject} and we shall say no more.",
+    "Sir, I am detecting a lapse in concentration. Do try to keep up.",
+    "{name}, the ceiling is not on the syllabus.",
+    "Focus is at {focus_pct} percent today, {name}. There is room to improve.",
+    "Looking away again, {name}? The exam will not look away from you.",
+    "{name}, {goals_left} goals remain. Shall we get back to them?",
+    "Your syllabus is patient, {name}, but the calendar is not. {days_left} days left.",
+    "A brief wander is fine, {name}. A long one costs you chapters.",
+    "{name}, I would hate to log this as a hobby. Back to {subject}.",
+    "Attention, {name}. {wasted_min} minutes lost so far. Let us stop the count here.",
+    "The Chartered Accountant of your dreams is watching, {name}. Disappointed, but watching.",
+    "{name}, one chapter at a time. Start with the one in front of you.",
+    "Quick nudge, {name}: your focus is at {focus_pct} percent. Let us lift it."
+  ],
+  "roast_2": [
+    "{name}, {wasted_min} minutes wasted today. That is {chapters_equiv} chapters you could have finished. Impressive, in the wrong direction.",
+    "Wandering again, {name}? That is warning number {warnings}. I am keeping count, even if you are not.",
+    "{name}, {days_left} days to the exam and you are staring at the wall. Bold strategy.",
+    "You have lost {wasted_min} minutes today. {subject} did not ask for that.",
+    "{name}, your focus is {focus_pct} percent. A rank holder this is not.",
+    "{goals_left} goals still pending, {name}, and you are sightseeing.",
+    "I have seen faster progress from a government file, {name}. Back to {subject}.",
+    "Every minute you waste, someone else solves another problem. {wasted_min} minutes so far, {name}.",
+    "That is {chapters_equiv} chapters of wasted time, {name}. Do the arithmetic, you are an accountant.",
+    "{name}, the exam does not grade the effort you intend to make later.",
+    "Distraction number {warnings}, {name}. At this rate the books will file for abandonment.",
+    "{days_left} days left, {name}. Panic is not a study technique, but it soon will be.",
+    "Disappointing, {name}. {wasted_min} minutes gone and nothing to show for it.",
+    "Is the wall more interesting than {subject}, {name}? Apparently so.",
+    "{name}, your future self is reading these logs, and he is furious.",
+    "Back to work, {name}. {wasted_min} minutes is already too many.",
+    "Hello, {name}? {goals_left} goals pending and {days_left} days left. Where is your sense of urgency?"
+  ],
+  "roast_3": [
+    "{name}, what the fuck are you doing? {wasted_min} minutes wasted. Get back to {subject}. Now.",
+    "Warning number {warnings}, {name}. Are you fucking serious? {days_left} days to the exam!",
+    "{wasted_min} minutes of pure bullshit, {name}. That is {chapters_equiv} chapters you threw away.",
+    "Sit the fuck down and study, {name}. {goals_left} goals are still pending.",
+    "{name}, your focus is {focus_pct} percent. That is fucking pathetic.",
+    "Holy shit, {name}. {wasted_min} minutes. You are burning your own attempt to the ground.",
+    "{days_left} days left and you are daydreaming? Wake the fuck up, {name}.",
+    "Stop wasting time, {name}. Every wasted minute is a goddamn chapter you will not read.",
+    "Do you want to clear CA Final or not, {name}? Because this is not how you fucking do it.",
+    "{name}, you absolute clown. {warnings} warnings and {wasted_min} minutes wasted. Get your shit together.",
+    "This is bullshit, {name}. {chapters_equiv} chapters of wasted time. The syllabus will not read itself, you muppet.",
+    "{name}, I am running out of polite words. Get the fuck back to {subject}.",
+    "Seriously, {name}? {goals_left} goals pending and you are looking at the fucking scenery?",
+    "Your rivals are studying right now, {name}, and you have wasted {wasted_min} minutes. Fuck that. Move.",
+    "{name}, this is useless behaviour. Focus, or admit you are fine with failing.",
+    "Fucking hell, {name}. {focus_pct} percent focus. Is that your best?",
+    "No more excuses, {name}. Shut up, sit down, and study {subject}.",
+    "{name}, {wasted_min} minutes down the drain. Un-fucking-believable.",
+    "Damn it, {name}, {days_left} days left! Stop pissing about and open the book."
+  ],
+  "roast_clean": [
+    "{name}, a gentle reminder: please return to your studies.",
+    "Your focus has drifted a little, {name}. Back to {subject} when you are ready.",
+    "{name}, you have about {wasted_min} minutes of drift today. A fresh start is one glance away.",
+    "Time to refocus, {name}. {goals_left} goals are still waiting for you.",
+    "{name}, the exam is in {days_left} days. A little focus now goes a long way.",
+    "Let us bring your attention back, {name}. {subject} is ready when you are.",
+    "A short drift, {name}. Take a breath and return to the page.",
+    "{name}, your focus is at {focus_pct} percent. You can lift it from here.",
+    "Please return to your desk and your books, {name}. You are doing well overall.",
+    "{name}, about {chapters_equiv} chapters of time have slipped by today. Let us win some back.",
+    "Gentle nudge, {name}: the next chapter is waiting.",
+    "Steady, {name}. One calm, focused block and you are back on track.",
+    "{name}, I believe in you. Back to {subject}, one page at a time.",
+    "Focus check, {name}. Shall we get back to the plan for today?",
+    "{name}, a small stretch and a sip of water, then back to the books.",
+    "Your goals are still within reach, {name}. {goals_left} remain. Let us go.",
+    "Attention drifting, {name}. Let us gently steer it back to {subject}."
+  ],
+  "returned": [
+    "Welcome back, {name}. Focus restored.",
+    "Attention recovered. Well done, {name}.",
+    "There we are, {name}. Back on target.",
+    "Focus re-established. Carry on, {name}."
+  ],
+  "motivate": [
+    "{name}, every chapter you finish is one less between you and the May attempt. Keep going.",
+    "You have done harder things than this, {name}. One more chapter.",
+    "Small, steady sessions win exams, {name}. Another focused block starts now.",
+    "Rank holders are made on the days they did not feel like studying. Today is one of those days, {name}.",
+    "{days_left} days is plenty if you use each one, {name}."
+  ],
+  "carried": [
+    "{name}, you have unfinished goals from yesterday. Shall I move them to today?"
+  ],
+  "streak_25": [
+    "Twenty-five minutes of unbroken focus, {name}. Splendid.",
+    "That is {streak_min} minutes without a single lapse, {name}. Keep it going.",
+    "Twenty-five minute streak, {name}. This is how rank holders work.",
+    "Not one wandering glance in {streak_min} minutes, {name}. Superb.",
+    "{name}, a clean twenty-five minute block. Take a one minute stretch if you like, then go again.",
+    "Focus streak: {streak_min} minutes. Well done, {name}.",
+    "Steady hands, steady eyes, {name}. {streak_min} minutes locked in.",
+    "Impressive discipline, {name}. {streak_min} minutes in the zone."
+  ],
+  "streak_50": [
+    "Fifty minutes of unbroken focus, {name}. That is exceptional.",
+    "{streak_min} minutes without a lapse. You are in the zone, {name}.",
+    "Fifty minute streak, {name}. The May attempt should be nervous.",
+    "{name}, fifty minutes of pure concentration. Take a proper break, you have earned it.",
+    "Remarkable, {name}. {streak_min} minutes and not once did you look away.",
+    "Elite focus, {name}. Fifty minutes locked on {subject}.",
+    "That is a fifty minute streak, {name}. Marvellous work.",
+    "{name}, this is what a rank holder's afternoon looks like. {streak_min} minutes straight."
+  ],
+  "goal_done": [
+    "Goal complete, {name}. One step closer to the attempt.",
+    "Another item ticked off, {name}. Splendid.",
+    "Nicely done, {name}. The pending list shrinks to {goals_left}.",
+    "That is one more down, {name}. {goals_left} to go.",
+    "Well done, {name}. Progress is progress.",
+    "Chapter conquered, {name}. {days_left} days left and you are moving.",
+    "Excellent, {name}. The syllabus is a little smaller now.",
+    "Ticked and done, {name}. Keep the momentum.",
+    "Another one in the bag, {name}. Rank holders do exactly this."
+  ],
+  "all_goals": [
+    "All of today's goals are complete, {name}. You have earned a break.",
+    "Every goal done, {name}. A flawless plan execution.",
+    "Plan cleared, {name}. Tomorrow's version of you says thank you.",
+    "Zero goals left, {name}. Outstanding. Rest well, or add one more if you are feeling dangerous.",
+    "That is the whole list, {name}. Superb work today.",
+    "All goals ticked, {name}. This is how attempts are cleared.",
+    "Clean sweep, {name}. {days_left} days to go and you are ahead of the plan."
+  ],
+  "high_focus": [
+    "Your focus is above {pct} percent this session, {name}. Excellent.",
+    "{pct} percent focus, {name}. That is rank holder territory.",
+    "Outstanding concentration this session, {name}. {pct} percent and counting.",
+    "{name}, {pct} percent focus. I have nothing to roast. Frankly, it is unsettling.",
+    "Superb session, {name}. {focus} focused at {pct} percent.",
+    "High focus confirmed, {name}. {pct} percent. Keep this standard.",
+    "Eighty percent and above, {name}. The syllabus is quaking."
+  ],
+  "personal_best": [
+    "New personal best, {name}! More focused time today than any day on record.",
+    "Record broken, {name}. {focus} focused today, your best yet.",
+    "Personal best, {name}. Today beats every previous day. Brilliant.",
+    "{name}, that is your most focused day ever. Be proud of it.",
+    "A new record for focus, {name}: {focus} so far. Magnificent.",
+    "History made, {name}. Your best focused day on record, and it is not over yet.",
+    "Best day ever, {name}. {focus} of focus. Remember how this feels."
+  ],
+  "verdict_S": [
+    "Grade S, {name}. {focus} of focus at {pct} percent. Absolutely magnificent. Rank holder behaviour.",
+    "Grade S today, {name}. {pct} percent focus over {focus}, and {goals_done} of {goals_total} goals done. The May attempt should be nervous.",
+    "A perfect day, {name}. Grade S. Sleep well, you have earned every minute of it.",
+    "Grade S, {name}. {focus} focused. I have no criticism whatsoever, and I am slightly concerned by that.",
+    "Outstanding, {name}. Grade S. This is exactly what clearing CA Final looks like."
+  ],
+  "verdict_A": [
+    "Grade A, {name}. {focus} of focus at {pct} percent. Excellent work.",
+    "A strong day, {name}. Grade A, {pct} percent focus. One more push and that becomes an S.",
+    "Grade A today, {name}, and {goals_done} of {goals_total} goals done. Well earned.",
+    "Very good, {name}. Grade A. {focus} focused, only {wasted_min} minutes lost. Keep this up for {days_left} days.",
+    "Grade A, {name}. Consistency like this clears exams."
+  ],
+  "verdict_B": [
+    "Grade B, {name}. {focus} of focus at {pct} percent. Respectable, with room to improve.",
+    "A decent day, {name}. Grade B. You lost {wasted_min} minutes that you can win back tomorrow.",
+    "Grade B today, {name}. Solid, but the syllabus remains unimpressed.",
+    "Not bad, {name}. Grade B, {pct} percent. Cut the distractions and this becomes an A.",
+    "Grade B, {name}. {goals_done} of {goals_total} goals done. Tomorrow, aim higher."
+  ],
+  "verdict_C": [
+    "Grade C, {name}. {pct} percent focus and {wasted_min} minutes wasted. That is {chapters_equiv} chapters, gone.",
+    "Mediocre, {name}. Grade C. The exam is in {days_left} days and it does not grade on a curve for effort.",
+    "Grade C today, {name}. I have seen better from a houseplant, and the houseplant did not even try.",
+    "Grade C, {name}. {focus} of focus, and {goals_left} goals still pending. Tomorrow, show up properly.",
+    "A weak day, {name}. Grade C. You know you can do better, and so do I.",
+    "Grade C, {name}. Average is not how you clear CA Final."
+  ],
+  "verdict_F": [
+    "Grade F, {name}. {pct} percent focus and {wasted_min} minutes wasted. That is {chapters_equiv} chapters you just flushed away. Fuck that, and fix it tomorrow.",
+    "Grade F today, {name}. {focus} of focus. {days_left} days to the exam, and this is a joke.",
+    "Failed the day, {name}. Grade F. Sort your shit out before the exam does it for you.",
+    "Grade F, {name}. {goals_left} goals untouched and {wasted_min} minutes wasted. Absolutely unacceptable.",
+    "That was a fucking waste of a day, {name}. Grade F. Tomorrow starts at the first alarm, no excuses.",
+    "Grade F, {name}. I have seen houseplants with a better work ethic. Do better."
+  ],
+  "verdict_C_clean": [
+    "Grade C, {name}. {pct} percent focus. There is room to improve, and tomorrow is a fresh start.",
+    "A below-average day, {name}. Grade C. Aim for fewer distractions tomorrow.",
+    "Grade C today, {name}. {wasted_min} minutes slipped away. Let us win them back.",
+    "Grade C, {name}. You are capable of much better. Let us plan an early start."
+  ],
+  "verdict_F_clean": [
+    "Grade F, {name}. {pct} percent focus today. It happens. Let us reset and make tomorrow count.",
+    "A tough day, {name}. Grade F. Rest, then come back with a plan for {days_left} days.",
+    "Grade F today, {name}. {wasted_min} minutes slipped by. Tomorrow is a clean slate.",
+    "Grade F, {name}. Do not be discouraged. One focused session tomorrow changes the picture."
+  ],
+  "verdict_none": [
+    "Not enough tracked time today for a grade, {name}. Tomorrow, let me watch a proper session.",
+    "No full session recorded today, {name}, so no grade yet."
+  ]
+}

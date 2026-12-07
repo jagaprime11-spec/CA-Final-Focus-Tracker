@@ -1,0 +1,224 @@
+2026-11-20 14:55:06 | START   | text='' | intent=None | args={} | vosk model loaded, grammar 544 words, topics 174
+2026-11-20 14:55:07 | MIC     | text='' | intent=None | args={} | stream opened, device=Microphone (Realtek(R) Audio)
+2026-11-20 14:56:37 | IGNORED | text='additional' | intent=None | args={} | no wake word rawpeak=12129 gain=x1.4
+2026-11-20 14:56:42 | IGNORED | text='cost' | intent=None | args={} | no wake word rawpeak=12325 gain=x1.6
+2026-11-20 14:58:17 | IGNORED | text='calibrate' | intent=recalibrate | args={} | no wake word rawpeak=16668 gain=x1.0
+2026-11-20 15:00:42 | IGNORED | text='break' | intent=pause | args={} | no wake word rawpeak=24921 gain=x1.0
+2026-11-20 15:00:48 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=20432 gain=x1.0
+2026-11-20 15:00:53 | CMD     | text='break' | intent=pause | args={} | rawpeak=23006 gain=x1.0
+2026-11-20 15:00:53 | REPLY   | text='Tracking paused.' | intent=None | args={}
+2026-11-20 15:01:13 | CMD     | text='jervis resume' | intent=resume | args={} | rawpeak=26836 gain=x1.0
+2026-11-20 15:01:13 | REPLY   | text='Resuming. Back to the books.' | intent=None | args={}
+2026-11-20 15:01:35 | IGNORED | text='principles' | intent=None | args={} | no wake word rawpeak=17072 gain=x1.0
+2026-11-20 15:01:36 | IGNORED | text='approaches' | intent=None | args={} | no wake word rawpeak=13219 gain=x1.0
+2026-11-20 15:01:41 | IGNORED | text='mergers' | intent=None | args={} | no wake word rawpeak=16755 gain=x1.1
+2026-11-20 15:01:45 | IGNORED | text='model' | intent=None | args={} | no wake word rawpeak=16280 gain=x1.0
+2026-11-20 15:01:50 | IGNORED | text='valuation' | intent=None | args={} | no wake word rawpeak=18554 gain=x1.0
+2026-11-20 15:02:44 | IGNORED | text='commerce' | intent=None | args={} | no wake word rawpeak=17501 gain=x1.0
+2026-11-20 15:04:11 | IGNORED | text='hundred studying focused valuation' | intent=start_study | args={"paper": "SPOM-C-VAL", "chapter": null, "item": null, "need_chapter": true} | no wake word rawpeak=18202 gain=x1.0
+2026-11-20 15:04:14 | IGNORED | text='o costing' | intent=None | args={} | no wake word rawpeak=20373 gain=x1.0
+2026-11-20 15:04:19 | IGNORED | text='focused' | intent=None | args={} | no wake word rawpeak=19092 gain=x1.0
+2026-11-20 15:04:39 | IGNORED | text='companies' | intent=None | args={} | no wake word rawpeak=13212 gain=x1.3
+2026-11-20 15:10:26 | IGNORED | text='g' | intent=None | args={} | no wake word rawpeak=13335 gain=x1.3
+2026-11-20 15:10:31 | IGNORED | text='should' | intent=None | args={} | no wake word rawpeak=7512 gain=x1.8
+2026-11-20 15:13:58 | IGNORED | text='break' | intent=pause | args={} | no wake word rawpeak=18276 gain=x1.0
+2026-11-20 15:14:08 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=26984 gain=x1.0
+2026-11-20 15:14:10 | CMD     | text='break' | intent=pause | args={} | rawpeak=20596 gain=x1.0
+2026-11-20 15:14:10 | REPLY   | text='Tracking paused.' | intent=None | args={}
+2026-11-20 15:16:39 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=24430 gain=x1.0
+2026-11-20 15:16:44 | CMD     | text='resume' | intent=resume | args={} | rawpeak=19525 gain=x1.0
+2026-11-20 15:16:44 | REPLY   | text='Resuming. Back to the books.' | intent=None | args={}
+2026-11-20 15:17:15 | IGNORED | text='purpose valuation' | intent=None | args={} | no wake word rawpeak=14680 gain=x1.1
+2026-11-20 15:17:35 | IGNORED | text='never' | intent=None | args={} | no wake word rawpeak=13564 gain=x1.2
+2026-11-20 15:18:23 | IGNORED | text='purpose evaluation' | intent=None | args={} | no wake word rawpeak=13785 gain=x1.0
+2026-11-20 15:18:29 | IGNORED | text='purpose valuation' | intent=None | args={} | no wake word rawpeak=14098 gain=x1.2
+2026-11-20 15:18:31 | IGNORED | text='valuation' | intent=None | args={} | no wake word rawpeak=13543 gain=x1.3
+2026-11-20 15:18:35 | IGNORED | text='calibrate' | intent=recalibrate | args={} | no wake word rawpeak=14114 gain=x1.3
+2026-11-20 15:18:38 | IGNORED | text='interest' | intent=None | args={} | no wake word rawpeak=16214 gain=x1.1
+2026-11-20 15:18:41 | IGNORED | text='data' | intent=None | args={} | no wake word rawpeak=19242 gain=x1.0
+2026-11-20 15:19:11 | IGNORED | text='many' | intent=None | args={} | no wake word rawpeak=17826 gain=x1.1
+2026-11-20 15:19:28 | IGNORED | text='concepts' | intent=None | args={} | no wake word rawpeak=15153 gain=x1.1
+2026-11-20 15:19:31 | IGNORED | text='value' | intent=None | args={} | no wake word rawpeak=14918 gain=x1.2
+2026-11-20 15:19:35 | IGNORED | text='disclosures' | intent=None | args={} | no wake word rawpeak=17433 gain=x1.0
+2026-11-20 15:19:37 | IGNORED | text='exposure' | intent=None | args={} | no wake word rawpeak=18396 gain=x1.0
+2026-11-20 15:19:40 | IGNORED | text='value' | intent=None | args={} | no wake word rawpeak=18898 gain=x1.0
+2026-11-20 15:19:45 | IGNORED | text='valuation' | intent=None | args={} | no wake word rawpeak=18872 gain=x1.0
+2026-11-20 15:19:50 | IGNORED | text='profits' | intent=None | args={} | no wake word rawpeak=20786 gain=x1.0
+2026-11-20 15:19:51 | IGNORED | text='data content' | intent=None | args={} | no wake word rawpeak=11176 gain=x1.0
+2026-11-20 15:19:53 | IGNORED | text='information' | intent=None | args={} | no wake word rawpeak=13714 gain=x1.0
+2026-11-20 15:19:56 | IGNORED | text='information' | intent=None | args={} | no wake word rawpeak=15124 gain=x1.2
+2026-11-20 15:20:01 | IGNORED | text='procedure' | intent=None | args={} | no wake word rawpeak=16927 gain=x1.0
+2026-11-20 15:20:22 | IGNORED | text='validation' | intent=None | args={} | no wake word rawpeak=19590 gain=x1.0
+2026-11-20 15:20:26 | IGNORED | text='evaluation' | intent=None | args={} | no wake word rawpeak=14313 gain=x1.1
+2026-11-20 15:20:30 | IGNORED | text='registration' | intent=None | args={} | no wake word rawpeak=16270 gain=x1.0
+2026-11-20 15:20:33 | IGNORED | text='learn' | intent=None | args={} | no wake word rawpeak=15652 gain=x1.1
+2026-11-20 15:20:41 | IGNORED | text='many purpose evaluation' | intent=None | args={} | no wake word rawpeak=17282 gain=x1.0
+2026-11-20 15:20:58 | IGNORED | text='value' | intent=None | args={} | no wake word rawpeak=20647 gain=x1.0
+2026-11-20 15:21:10 | IGNORED | text='data appointment' | intent=None | args={} | no wake word rawpeak=16105 gain=x1.0
+2026-11-20 15:21:12 | IGNORED | text='disclosures value' | intent=None | args={} | no wake word rawpeak=17503 gain=x1.0
+2026-11-20 15:21:13 | IGNORED | text='fundamentals' | intent=None | args={} | no wake word rawpeak=12688 gain=x1.1
+2026-11-20 15:21:15 | IGNORED | text='information procedure' | intent=None | args={} | no wake word rawpeak=15683 gain=x1.1
+2026-11-20 15:21:17 | IGNORED | text='methodologies' | intent=None | args={} | no wake word rawpeak=19416 gain=x1.0
+2026-11-20 15:21:19 | IGNORED | text='additional' | intent=None | args={} | no wake word rawpeak=14836 gain=x1.0
+2026-11-20 15:21:22 | IGNORED | text='practice inquiry included' | intent=None | args={} | no wake word rawpeak=19142 gain=x1.0
+2026-11-20 15:21:26 | IGNORED | text='completion' | intent=None | args={} | no wake word rawpeak=17699 gain=x1.0
+2026-11-20 15:21:46 | IGNORED | text='thirty' | intent=None | args={} | no wake word rawpeak=11225 gain=x1.5
+2026-11-20 15:21:47 | IGNORED | text='twentieth' | intent=None | args={} | no wake word rawpeak=11223 gain=x1.5
+2026-11-20 15:21:59 | IGNORED | text='special' | intent=None | args={} | no wake word rawpeak=11438 gain=x1.5
+2026-11-20 15:24:42 | IGNORED | text='international' | intent=None | args={} | no wake word rawpeak=15769 gain=x1.0
+2026-11-20 15:24:44 | IGNORED | text='registration' | intent=None | args={} | no wake word rawpeak=12115 gain=x1.2
+2026-11-20 15:24:55 | IGNORED | text='latest' | intent=None | args={} | no wake word rawpeak=14884 gain=x1.1
+2026-11-20 15:25:04 | IGNORED | text='third' | intent=None | args={} | no wake word rawpeak=18176 gain=x1.0
+2026-11-20 15:25:16 | IGNORED | text='persons' | intent=None | args={} | no wake word rawpeak=14754 gain=x1.1
+2026-11-20 15:27:58 | WAKE    | text='jarvis' | intent=None | args={} | wake word only, waiting for the command rawpeak=27046 gain=x1.0
+2026-11-20 15:27:59 | CMD     | text='break' | intent=pause | args={} | rawpeak=14301 gain=x1.0
+2026-11-20 15:27:59 | REPLY   | text='Tracking paused.' | intent=None | args={}
+2026-11-20 15:28:50 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=23728 gain=x1.0
+2026-11-20 15:28:54 | CMD     | text='resume' | intent=resume | args={} | rawpeak=21914 gain=x1.0
+2026-11-20 15:28:54 | REPLY   | text='Resuming. Back to the books.' | intent=None | args={}
+2026-11-20 15:38:35 | WAKE    | text='travis' | intent=None | args={} | wake word only, waiting for the command rawpeak=25259 gain=x1.0
+2026-11-20 15:38:53 | IGNORED | text='break' | intent=pause | args={} | no wake word rawpeak=24980 gain=x1.0
+2026-11-20 15:39:01 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=24430 gain=x1.0
+2026-11-20 15:39:03 | CMD     | text='break' | intent=pause | args={} | rawpeak=22990 gain=x1.0
+2026-11-20 15:39:03 | REPLY   | text='Tracking paused.' | intent=None | args={}
+2026-11-20 15:39:12 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=25702 gain=x1.0
+2026-11-20 15:39:16 | CMD     | text='resume' | intent=resume | args={} | rawpeak=17645 gain=x1.0
+2026-11-20 15:39:16 | REPLY   | text='Resuming. Back to the books.' | intent=None | args={}
+2026-11-20 15:45:00 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=23660 gain=x1.0
+2026-11-20 15:45:02 | CMD     | text='break' | intent=pause | args={} | rawpeak=18964 gain=x1.0
+2026-11-20 15:45:02 | REPLY   | text='Tracking paused.' | intent=None | args={}
+2026-11-20 15:55:26 | IGNORED | text='finished' | intent=mark_complete | args={"paper": null, "chapter": null} | no wake word rawpeak=7017 gain=x2.9
+2026-11-20 16:00:20 | IGNORED | text='not' | intent=None | args={} | no wake word rawpeak=14045 gain=x1.3
+2026-11-20 16:01:41 | IGNORED | text='debit' | intent=None | args={} | no wake word rawpeak=16218 gain=x1.1
+2026-11-20 16:03:06 | IGNORED | text='for' | intent=None | args={} | no wake word rawpeak=4827 gain=x4.1
+2026-11-20 16:03:17 | IGNORED | text='for' | intent=None | args={} | no wake word rawpeak=3389 gain=x4.9
+2026-11-20 16:18:36 | IGNORED | text='evasion' | intent=None | args={} | no wake word rawpeak=22238 gain=x1.0
+2026-11-20 16:19:05 | IGNORED | text='oh' | intent=None | args={} | no wake word rawpeak=14424 gain=x1.2
+2026-11-20 16:20:51 | IGNORED | text='should' | intent=None | args={} | no wake word rawpeak=11571 gain=x1.8
+2026-11-20 16:30:38 | IGNORED | text='how' | intent=None | args={} | no wake word rawpeak=10265 gain=x1.8
+2026-11-20 16:33:21 | IGNORED | text='lean' | intent=None | args={} | no wake word rawpeak=5393 gain=x2.1
+2026-11-20 16:39:35 | IGNORED | text='r' | intent=None | args={} | no wake word rawpeak=8707 gain=x2.0
+2026-11-20 16:44:13 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=28262 gain=x1.0
+2026-11-20 16:44:15 | CMD     | text='resume' | intent=resume | args={} | rawpeak=18591 gain=x1.0
+2026-11-20 16:44:15 | REPLY   | text='Resuming. Back to the books.' | intent=None | args={}
+2026-11-20 16:46:29 | IGNORED | text='approaches' | intent=None | args={} | no wake word rawpeak=16467 gain=x1.1
+2026-11-20 16:47:17 | IGNORED | text='systems' | intent=None | args={} | no wake word rawpeak=17986 gain=x1.0
+2026-11-20 16:52:08 | IGNORED | text='pay' | intent=None | args={} | no wake word rawpeak=13226 gain=x1.3
+2026-11-20 16:52:13 | IGNORED | text='deduction' | intent=None | args={} | no wake word rawpeak=14865 gain=x1.2
+2026-11-20 16:52:20 | IGNORED | text='oppression' | intent=None | args={} | no wake word rawpeak=15382 gain=x1.0
+2026-11-20 16:52:32 | IGNORED | text='finished insolvency' | intent=mark_complete | args={"paper": null, "chapter": null} | no wake word rawpeak=18380 gain=x1.0
+2026-11-20 16:52:34 | IGNORED | text='thirtieth' | intent=None | args={} | no wake word rawpeak=16200 gain=x1.0
+2026-11-20 16:52:35 | IGNORED | text='approaches' | intent=None | args={} | no wake word rawpeak=14022 gain=x1.1
+2026-11-20 16:52:36 | IGNORED | text='begin' | intent=None | args={} | no wake word rawpeak=16049 gain=x1.0
+2026-11-20 16:52:38 | IGNORED | text='port' | intent=None | args={} | no wake word rawpeak=15250 gain=x1.1
+2026-11-20 16:52:42 | IGNORED | text='reporting' | intent=None | args={} | no wake word rawpeak=18033 gain=x1.0
+2026-11-20 16:58:39 | WAKE    | text='jarvis' | intent=None | args={} | wake word only, waiting for the command rawpeak=25092 gain=x1.0
+2026-11-20 16:58:42 | CMD     | text='break' | intent=pause | args={} | rawpeak=17925 gain=x1.0
+2026-11-20 16:58:42 | REPLY   | text='Tracking paused.' | intent=None | args={}
+2026-11-20 17:02:00 | IGNORED | text='lease' | intent=None | args={} | no wake word rawpeak=8851 gain=x2.0
+2026-11-20 17:46:52 | IGNORED | text='acquisition' | intent=None | args={} | no wake word rawpeak=7031 gain=x2.4
+2026-11-20 17:49:12 | IGNORED | text='oh' | intent=None | args={} | no wake word rawpeak=12190 gain=x1.3
+2026-11-20 17:55:37 | IGNORED | text='oh' | intent=None | args={} | no wake word rawpeak=13629 gain=x1.4
+2026-11-20 17:57:37 | IGNORED | text='rate' | intent=None | args={} | no wake word rawpeak=19758 gain=x1.0
+2026-11-20 17:57:49 | WAKE    | text='charge' | intent=None | args={} | wake word only, waiting for the command rawpeak=29379 gain=x1.0
+2026-11-20 17:58:04 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=25578 gain=x1.0
+2026-11-20 17:58:14 | IGNORED | text='give' | intent=None | args={} | no wake word rawpeak=24049 gain=x1.0
+2026-11-20 17:58:29 | IGNORED | text='third' | intent=None | args={} | no wake word rawpeak=22977 gain=x1.0
+2026-11-20 18:02:22 | IGNORED | text='i' | intent=None | args={} | no wake word rawpeak=7116 gain=x2.5
+2026-11-20 18:08:19 | IGNORED | text='cancel' | intent=None | args={} | no wake word rawpeak=5795 gain=x2.4
+2026-11-20 18:14:31 | IGNORED | text='mark open' | intent=None | args={} | no wake word rawpeak=18016 gain=x1.0
+2026-11-20 18:15:12 | IGNORED | text='appeals' | intent=None | args={} | no wake word rawpeak=25289 gain=x1.0
+2026-11-20 18:15:37 | IGNORED | text='foreign' | intent=None | args={} | no wake word rawpeak=32442 gain=x1.0
+2026-11-20 18:17:08 | IGNORED | text='g' | intent=None | args={} | no wake word rawpeak=31635 gain=x1.0
+2026-11-20 18:19:19 | IGNORED | text='foreign' | intent=None | args={} | no wake word rawpeak=24219 gain=x1.0
+2026-11-20 18:19:30 | IGNORED | text='long' | intent=None | args={} | no wake word rawpeak=21578 gain=x1.0
+2026-11-20 18:19:50 | IGNORED | text='refund' | intent=None | args={} | no wake word rawpeak=24459 gain=x1.0
+2026-11-20 18:21:46 | IGNORED | text='now' | intent=None | args={} | no wake word rawpeak=22270 gain=x1.0
+2026-11-20 18:29:06 | IGNORED | text='advanced' | intent=None | args={} | no wake word rawpeak=27989 gain=x1.0
+2026-11-20 18:29:08 | IGNORED | text='learning' | intent=None | args={} | no wake word rawpeak=25040 gain=x1.0
+2026-11-20 18:29:13 | NOISE   | text='[unk]' | intent=None | args={} | rawpeak=32203 gain=x1.0
+2026-11-20 18:31:04 | IGNORED | text='leasing' | intent=None | args={} | no wake word rawpeak=20845 gain=x1.0
+2026-11-20 18:41:16 | IGNORED | text='digital' | intent=None | args={} | no wake word rawpeak=20021 gain=x1.0
+2026-11-20 18:42:59 | IGNORED | text='board' | intent=None | args={} | no wake word rawpeak=19703 gain=x1.0
+2026-11-20 18:44:00 | IGNORED | text='y' | intent=None | args={} | no wake word rawpeak=16705 gain=x1.2
+2026-11-20 18:44:05 | IGNORED | text='never' | intent=None | args={} | no wake word rawpeak=16930 gain=x1.0
+2026-11-20 18:45:27 | IGNORED | text='me' | intent=None | args={} | no wake word rawpeak=9252 gain=x1.0
+2026-11-20 18:46:19 | IGNORED | text='w' | intent=None | args={} | no wake word rawpeak=17896 gain=x1.0
+2026-11-20 18:46:40 | IGNORED | text='z' | intent=None | args={} | no wake word rawpeak=22159 gain=x1.0
+2026-11-20 18:46:56 | IGNORED | text='z' | intent=None | args={} | no wake word rawpeak=13479 gain=x1.2
+2026-11-20 18:47:51 | IGNORED | text='switch' | intent=None | args={} | no wake word rawpeak=17008 gain=x1.0
+2026-11-20 18:48:11 | IGNORED | text='roast' | intent=None | args={} | no wake word rawpeak=24466 gain=x1.0
+2026-11-20 18:48:16 | IGNORED | text='governance' | intent=None | args={} | no wake word rawpeak=16950 gain=x1.0
+2026-11-20 18:48:31 | IGNORED | text='lean' | intent=None | args={} | no wake word rawpeak=24803 gain=x1.0
+2026-11-20 18:48:53 | IGNORED | text='long' | intent=None | args={} | no wake word rawpeak=14027 gain=x1.0
+2026-11-20 18:49:03 | IGNORED | text='read' | intent=None | args={} | no wake word rawpeak=19514 gain=x1.0
+2026-11-20 18:49:06 | IGNORED | text='do' | intent=None | args={} | no wake word rawpeak=13224 gain=x1.2
+2026-11-20 18:49:47 | IGNORED | text='other' | intent=None | args={} | no wake word rawpeak=18424 gain=x1.0
+2026-11-20 18:50:02 | IGNORED | text='need' | intent=None | args={} | no wake word rawpeak=24406 gain=x1.0
+2026-11-20 18:50:13 | IGNORED | text='direct' | intent=None | args={} | no wake word rawpeak=18621 gain=x1.0
+2026-11-20 18:51:44 | IGNORED | text='report' | intent=report | args={} | no wake word rawpeak=13983 gain=x1.5
+2026-11-20 18:53:04 | IGNORED | text='nothing' | intent=None | args={} | no wake word rawpeak=12037 gain=x1.4
+2026-11-20 18:54:58 | IGNORED | text='digital' | intent=None | args={} | no wake word rawpeak=3021 gain=x5.3
+2026-11-20 18:59:41 | IGNORED | text='number' | intent=None | args={} | no wake word rawpeak=8557 gain=x1.1
+2026-11-20 19:13:13 | IGNORED | text='now' | intent=None | args={} | no wake word rawpeak=14552 gain=x1.2
+2026-11-20 19:13:54 | IGNORED | text='laws' | intent=None | args={} | no wake word rawpeak=22544 gain=x1.0
+2026-11-20 19:20:55 | IGNORED | text='tan' | intent=None | args={} | no wake word rawpeak=5560 gain=x1.8
+2026-11-20 19:21:01 | IGNORED | text='planning' | intent=None | args={} | no wake word rawpeak=9394 gain=x2.0
+2026-11-20 19:26:55 | IGNORED | text='india' | intent=None | args={} | no wake word rawpeak=16466 gain=x1.1
+2026-11-20 19:28:46 | IGNORED | text='oh' | intent=None | args={} | no wake word rawpeak=25206 gain=x1.0
+2026-11-20 19:29:58 | IGNORED | text='social' | intent=None | args={} | no wake word rawpeak=6846 gain=x2.4
+2026-11-20 19:32:40 | IGNORED | text='ethics' | intent=None | args={} | no wake word rawpeak=9496 gain=x1.8
+2026-11-20 19:38:34 | IGNORED | text='appointment' | intent=None | args={} | no wake word rawpeak=4140 gain=x4.1
+2026-11-20 19:46:04 | IGNORED | text='cycle' | intent=None | args={} | no wake word rawpeak=9892 gain=x1.7
+2026-11-20 19:47:50 | IGNORED | text='data' | intent=None | args={} | no wake word rawpeak=8471 gain=x1.8
+2026-11-20 19:57:22 | IGNORED | text='talking' | intent=None | args={} | no wake word rawpeak=6716 gain=x2.4
+2026-11-20 20:04:21 | IGNORED | text='much' | intent=None | args={} | no wake word rawpeak=20998 gain=x1.0
+2026-11-20 20:04:27 | IGNORED | text='oh' | intent=None | args={} | no wake word rawpeak=23342 gain=x1.0
+2026-11-20 21:23:50 | ERROR   | text='' | intent=None | args={} | no audio for 4 s - reopening the microphone
+2026-11-20 21:23:54 | MIC     | text='' | intent=None | args={} | stream opened, device=Microphone (Realtek(R) Audio)
+2026-11-21 13:12:10 | START   | text='' | intent=None | args={} | vosk model loaded, grammar 544 words, topics 174
+2026-11-21 13:12:11 | MIC     | text='' | intent=None | args={} | stream opened, device=Microphone (Realtek(R) Audio)
+2026-11-21 13:13:45 | WAKE    | text='jarvis' | intent=None | args={} | wake word only, waiting for the command rawpeak=29116 gain=x1.0
+2026-11-21 13:13:46 | CMD     | text='break' | intent=pause | args={} | rawpeak=25360 gain=x1.0
+2026-11-21 13:13:47 | REPLY   | text='Tracking paused.' | intent=None | args={}
+2026-11-22 00:06:33 | START   | text='' | intent=None | args={} | vosk model loaded, grammar 544 words, topics 174
+2026-11-22 00:06:33 | MIC     | text='' | intent=None | args={} | stream opened, device=Microphone (Realtek(R) Audio)
+2026-11-22 00:07:20 | IGNORED | text='direct' | intent=None | args={} | no wake word rawpeak=23382 gain=x1.0
+2026-11-22 00:09:31 | IGNORED | text="nine's" | intent=None | args={} | no wake word rawpeak=27347 gain=x1.0
+2026-11-22 00:12:31 | IGNORED | text='learn' | intent=None | args={} | no wake word rawpeak=24158 gain=x1.0
+2026-11-22 00:21:49 | START   | text='' | intent=None | args={} | vosk model loaded, grammar 544 words, topics 174
+2026-11-22 00:21:49 | MIC     | text='' | intent=None | args={} | stream opened, device=Microphone (Realtek(R) Audio)
+2026-11-22 00:22:16 | WAKE    | text='charge' | intent=None | args={} | wake word only, waiting for the command rawpeak=26811 gain=x1.0
+2026-11-22 00:22:19 | CMD     | text='break' | intent=pause | args={} | rawpeak=27838 gain=x1.0
+2026-11-22 00:22:19 | REPLY   | text='Tracking paused.' | intent=None | args={}
+2026-11-22 00:22:34 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=28753 gain=x1.0
+2026-11-22 00:22:38 | CMD     | text='resume' | intent=resume | args={} | rawpeak=24478 gain=x1.0
+2026-11-22 00:22:38 | REPLY   | text='Resuming. Back to the books.' | intent=None | args={}
+2026-11-22 00:23:18 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=26050 gain=x1.0
+2026-11-22 00:23:23 | CMD     | text='mute' | intent=mute | args={} | rawpeak=24223 gain=x1.0
+2026-11-22 00:23:23 | REPLY   | text='Beep muted.' | intent=None | args={}
+2026-11-22 00:23:45 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=24849 gain=x1.0
+2026-11-22 00:23:50 | UNKNOWN | text='voice' | intent=None | args={} | rawpeak=26495 gain=x1.0
+2026-11-22 00:23:50 | REPLY   | text='Sorry Jaga, I did not catch that.' | intent=None | args={}
+2026-11-22 00:23:54 | UNKNOWN | text='voice' | intent=None | args={} | rawpeak=26698 gain=x1.0
+2026-11-22 00:23:54 | REPLY   | text='Sorry Jaga, I did not catch that.' | intent=None | args={}
+2026-11-22 00:23:56 | WAKE    | text='jarvis' | intent=None | args={} | wake word only, waiting for the command rawpeak=27548 gain=x1.0
+2026-11-22 00:24:01 | UNKNOWN | text='voice' | intent=None | args={} | rawpeak=27540 gain=x1.0
+2026-11-22 00:24:01 | REPLY   | text='Sorry Jaga, I did not catch that.' | intent=None | args={}
+2026-11-22 00:24:06 | UNKNOWN | text='voice' | intent=None | args={} | rawpeak=29623 gain=x1.0
+2026-11-22 00:24:06 | REPLY   | text='Sorry Jaga, I did not catch that.' | intent=None | args={}
+2026-11-22 00:24:09 | UNKNOWN | text='voice' | intent=None | args={} | rawpeak=25122 gain=x1.0
+2026-11-22 00:24:09 | REPLY   | text='Sorry Jaga, I did not catch that.' | intent=None | args={}
+2026-11-22 00:24:12 | UNKNOWN | text='voice' | intent=None | args={} | rawpeak=25650 gain=x1.0
+2026-11-22 00:24:12 | REPLY   | text='Sorry Jaga, I did not catch that.' | intent=None | args={}
+2026-11-22 00:24:16 | CMD     | text='quiet mute' | intent=voice_off | args={} | rawpeak=26263 gain=x1.0
+2026-11-22 00:24:16 | REPLY   | text='Voice off. Warnings will be silent.' | intent=None | args={}
+2026-11-22 00:24:52 | IGNORED | text='voice' | intent=None | args={} | no wake word rawpeak=19712 gain=x1.0
+2026-11-22 00:25:11 | WAKE    | text='jervis' | intent=None | args={} | wake word only, waiting for the command rawpeak=25839 gain=x1.0
+2026-11-22 00:25:14 | UNKNOWN | text='low voice' | intent=None | args={} | rawpeak=25362 gain=x1.0
+2026-11-22 00:25:14 | REPLY   | text='Sorry Jaga, I did not catch that.' | intent=None | args={}
+2026-11-22 00:25:17 | UNKNOWN | text='no' | intent=None | args={} | rawpeak=23791 gain=x1.0
+2026-11-22 00:25:17 | REPLY   | text='Sorry Jaga, I did not catch that.' | intent=None | args={}
+2026-11-22 00:25:20 | CMD     | text='now voice' | intent=start_study | args={"paper": "IDT", "chapter": null, "item": "IDT-09"} | rawpeak=26331 gain=x1.0
+2026-11-22 00:25:20 | REPLY   | text='Now studying IDT, Ch 9: GST: Tax Invoice, Credit and Debit Notes.' | intent=None | args={}
+2026-11-22 00:25:28 | IGNORED | text='studying' | intent=None | args={} | no wake word rawpeak=27127 gain=x1.0

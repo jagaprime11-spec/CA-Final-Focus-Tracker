@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-20",
+  "target_hours": null,
+  "items": [
+    {
+      "uid": "g5166728348417",
+      "title": "Ch 4: Valuation Documentation & Report",
+      "paper": "SPOM C - Valuation",
+      "item_id": "SPOM-C-VAL-04",
+      "done": true,
+      "done_time": "15:44",
+      "carried_from": null
+    },
+    {
+      "uid": "g5169111989501",
+      "title": "Ch 5: Valuation Standards",
+      "paper": "SPOM C - Valuation",
+      "item_id": "SPOM-C-VAL-05",
+      "done": false,
+      "done_time": null,
+      "carried_from": null
+    },
+    {
+      "uid": "g5169113815818",
+      "title": "Ch 6: Other Applications of Valuation",
+      "paper": "SPOM C - Valuation",
+      "item_id": "SPOM-C-VAL-06",
+      "done": false,
+      "done_time": null,
+      "carried_from": null
+    }
+  ]
+}

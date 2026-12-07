@@ -1,0 +1,52 @@
+{
+  "greeting": [
+    "Good day, {name}. All systems are online. Shall we begin the studying?",
+    "Welcome back, {name}. The syllabus has not shrunk in your absence."
+  ],
+  "distracted": [
+    "{name}, your attention appears to have wandered. The books are over here.",
+    "Sir, I am detecting a distinct lack of studying. Do try to keep up.",
+    "{name}, the ceiling is not on the syllabus.",
+    "Looking away again, {name}? The exam will not look away from you.",
+    "Focus levels dropping, {name}. I would hate to log this as a hobby.",
+    "{name}, the Chartered Accountant of your dreams is watching. Disappointed, but watching."
+  ],
+  "away": [
+    "{name}, the desk is empty. I assume the break is strategic.",
+    "Sir, I have lost visual contact. Please return to your post.",
+    "{name}, wherever you are, the books are still here, and so is the syllabus."
+  ],
+  "drowsy": [
+    "{name}, your eyes have been closed for some time. This is a study session, not a nap.",
+    "Sir, I am detecting sleep. Splash some water on your face.",
+    "{name}, I believe you are asleep. Debits and credits do not absorb themselves."
+  ],
+  "returned": [
+    "Welcome back, {name}. Focus restored.",
+    "Attention recovered. Well done, {name}.",
+    "There we are, {name}. Back on target."
+  ],
+  "goal_done": [
+    "Goal complete, {name}. One step closer to the attempt.",
+    "Another item ticked off, {name}. Splendid.",
+    "Nicely done, {name}. The pending list shrinks."
+  ],
+  "all_goals": [
+    "All of today's goals are complete, {name}. You have earned a break."
+  ],
+  "carried": [
+    "{name}, you have unfinished goals from yesterday. Shall I move them to today?"
+  ],
+  "verdict_low": [
+    "{name}, you focused for {focus}, which is {pct} percent. I have seen better from a houseplant.",
+    "{focus} of focus today, {name}. Tomorrow will be better, or at least, I will keep saying so."
+  ],
+  "verdict_mid": [
+    "{name}, {focus} of focus, {pct} percent. Respectable, with room for improvement.",
+    "Not bad, {name}. {focus} focused. The syllabus remains unimpressed."
+  ],
+  "verdict_high": [
+    "Excellent work, {name}. {focus} of focus at {pct} percent. Rank holder behaviour.",
+    "Outstanding, {name}. {pct} percent focus over {focus}. The May attempt should be nervous."
+  ]
+}
